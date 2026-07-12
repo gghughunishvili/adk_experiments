@@ -1,4 +1,3 @@
-```markdown
 # Google ADK Experiments
 
 This repository contains experiments and examples using the [Google Agent Development Kit (ADK)](https://github.com/google/agent-development-kit). It demonstrates two distinct approaches to building and interacting with LLM agents:
@@ -18,13 +17,11 @@ Before running any of the examples, you need to set up your environment, install
    source .venv/bin/activate
    pip install -r requirements.txt
 
-```
 
 2. **Add your Gemini API Key:**
 Create a `.env` file in the root directory and add your key:
 ```text
 GEMINI_API_KEY="your_actual_api_key_here"
-
 ```
 
 
